@@ -1,2 +1,3 @@
-# Writing-in-Science
+# Writing in Science
+
 A note for writing in science.
